@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <form class="form-left" id="form-left" >
+    <h2>Yangi Mahsulot Qo'shish</h2>
+   <div class="input-box">
+    <label for="name-input">Mahsulot nomi:</label>
+    <input type="text" id="name-input">
+   </div>
+      <div class="input-box">
+    <label for="url-input">Rasm URL:</label>
+    <input type="url" id="url-input" placeholder="https/example.com/images/jpg">
+   </div>
+   <div class="input-box">
+    <label for="narx-input">Narxi:</label>
+    <input type="number" id="narx-input" >
+   </div>
+      <div class="input-box">
+    <label for="son-input">Sotib olish soni:</label>
+    <input type="number" id="son-input" >
+   </div>
+    <div class="input-box checkbox">
+    <input type="checkbox" id="isSale" >
+    <label for="isSale">Skidka bor:</label>
+   </div>
+    <div class="input-box skidka" id="display">
+    <label for="skidka">Skidka foizi:</label>
+    <input type="number" id="skidka" >
+   </div>
+   <button class="add-btn" id="add">Mahsulot Qo'shish</button>
+    </div>
+    </form>
+    <div class="form-right">
+  <h2>Mahsulotlar Ro'yxati</h2>
+<table>
+      <thead>
+<tr>
+    <th>Rasm</th>
+    <th>Nomi</th>
+    <th>Narxi</th>
+    <th>Sotib olish	</th>
+    <th>Skidka</th>
+    <th>Amallar</th>
+</tr>
+  </thead>
+  <tbody id="product-list">
+<!-- <tr>
+    <td><img src="./images/Image.png" class="img" alt=""></td>
+    <td>mango</td>
+    <td>20 000</td>
+    <td>10ta</td>
+    <td>10%</td>
+    <td class="btns">
+        <button>edit</button>
+        <button>delete</button>
+    </td>
+</tr> -->
+  </tbody>
+</table>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>

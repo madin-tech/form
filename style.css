@@ -1,0 +1,46 @@
+.input-box{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: start;
+    justify-content: start;
+}
+body{
+    background-color: lightgrey;
+    display: flex;
+    gap: 100px;
+}
+.form-left{
+    padding: 20px 10px;
+}
+.skidka {
+    display: none;
+}
+.checkbox{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.img{
+    height: 50px;
+    width: 50px;
+    border-radius: 8px;
+}
+table{
+    border-collapse: collapse;
+    width: calc(100%-40px 400px);
+}
+tr,
+th, 
+td{
+    border: 1px solid red;
+    padding: 10px;
+}
+.form-right{
+padding: 5px;
+background-color: white;
+}
+tr{
+    /* display: flex;
+    gap: 10px; */
+}
